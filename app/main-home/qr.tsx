@@ -211,7 +211,7 @@ export default function QRCodeScreen() {
 					}
 				}}
 			>
-				<Text style={styles.downloadText}>DOWNLOAD</Text>
+				<Text style={styles.downloadText}>Take a screenshot</Text>
 			</TouchableOpacity>
 		</ScrollView>
 	);
@@ -251,13 +251,13 @@ const styles = StyleSheet.create({
 		marginBottom: 30,
 	},
 	downloadButton: {
-		backgroundColor: '#C34C4D',
+		backgroundColor: '#FFFFFF',
 		paddingVertical: 12,
 		paddingHorizontal: 40,
 		borderRadius: 6,
 	},
 	downloadText: {
-		color: '#fff',
+		color: '#000000',
 		fontSize: 16,
 		fontWeight: 'bold',
 	},
